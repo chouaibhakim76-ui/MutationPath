@@ -127,7 +127,8 @@ export default function App() {
             <p>
               Plotting each sample&rsquo;s distance from the founding virus against its sampling date should give a straight line
               whose slope is that rate. This root-to-tip regression is a standard first check on real sequence data, and here
-              you can see whether it recovers the number the model was given.
+              you can compare its answer with the number the model was given. Expect it to be close but not exact: samples share
+              ancestors, so their errors are correlated, which is why real analyses go on to fit the full tree.
             </p>
           </section>
 

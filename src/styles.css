@@ -309,6 +309,8 @@ text.axis {
   fill: var(--branch);
   stroke: var(--surface);
   stroke-width: 1;
+  /* dots of one colour share a path: paint rings first so fills cover them */
+  paint-order: stroke;
 }
 .tip.trunk {
   fill: var(--accent-mark);
@@ -320,6 +322,7 @@ text.axis {
 .dot {
   stroke: var(--surface);
   stroke-width: 1;
+  paint-order: stroke;
 }
 .dot.accent {
   fill: var(--accent-mark);
