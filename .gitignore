@@ -53,3 +53,6 @@ coverage/
 
 # Misc
 *.local
+
+# Playwright MCP output
+.playwright-mcp/
